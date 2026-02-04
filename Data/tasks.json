@@ -1,0 +1,112 @@
+[
+    {
+        "id": "1",
+        "titre": "R\u00e9union avec l'\u00e9quipe",
+        "description": "Pr\u00e9parer l'ordre du jour et les documents pour la r\u00e9union de lundi.",
+        "priorite": "\u00e9lev\u00e9e",
+        "statut": "en cours",
+        "date_creation": "2026-02-01",
+        "date_limite": "2026-02-05",
+        "responsable": "Abdou"
+    },
+    {
+        "id": "2",
+        "titre": "R\u00e9daction ",
+        "description": "R\u00e9diger le rapport trimestriel pour le d\u00e9partement marketing.",
+        "priorite": "faible",
+        "statut": "en cours",
+        "date_creation": "2026-02-02",
+        "date_limite": "2026-02-10",
+        "responsable": "Aissatou"
+    },
+    {
+        "id": "3",
+        "titre": "Mise \u00e0 jour site web",
+        "description": "Mettre \u00e0 jour la page d'accueil avec les derni\u00e8res actualit\u00e9s.",
+        "priorite": "faible",
+        "statut": "termin\u00e9e",
+        "date_creation": "2026-01-28",
+        "date_limite": "2026-02-03",
+        "responsable": "Balla"
+    },
+    {
+        "id": "4",
+        "titre": "Formation interne",
+        "description": "Organiser la formation sur le nouveau logiciel CRM.",
+        "priorite": "moyenne",
+        "statut": "en cours",
+        "date_creation": "2026-02-03",
+        "date_limite": "2026-02-12",
+        "responsable": "Fatou"
+    },
+    {
+        "id": "5",
+        "titre": "Audit des comptes clients",
+        "description": "V\u00e9rifier et mettre \u00e0 jour les informations de tous les comptes clients actifs.",
+        "priorite": "moyenne",
+        "statut": "\u00e0 faire",
+        "date_creation": "2026-01-25",
+        "date_limite": "2026-02-10",
+        "responsable": "Marie Kouyat\u00e9"
+    },
+    {
+        "id": "6",
+        "titre": "Plan marketing Q2",
+        "description": "\u00c9laborer le plan marketing pour le deuxi\u00e8me trimestre 2026.",
+        "priorite": "\u00e9lev\u00e9e",
+        "statut": "\u00e0 faire",
+        "date_creation": "2026-02-01",
+        "date_limite": "2026-02-20",
+        "responsable": "Seynabou"
+    },
+    {
+        "id": "7",
+        "titre": "Maintenance serveur",
+        "description": "V\u00e9rifier les sauvegardes et les mises \u00e0 jour des serveurs.",
+        "priorite": "faible",
+        "statut": "termin\u00e9e",
+        "date_creation": "2026-01-30",
+        "date_limite": "2026-02-02",
+        "responsable": "Khadim"
+    },
+    {
+        "id": "8",
+        "titre": "Cr\u00e9er brochure produit",
+        "description": "R\u00e9aliser la nouvelle brochure produit pour le lancement de Mars.",
+        "priorite": "moyenne",
+        "statut": "en cours",
+        "date_creation": "2026-02-02",
+        "date_limite": "2026-02-15",
+        "responsable": "Aminata"
+    },
+    {
+        "id": "9",
+        "titre": "Pr\u00e9parer facture clients",
+        "description": "G\u00e9n\u00e9rer toutes les factures pour les clients du mois de janvier.",
+        "priorite": "\u00e9lev\u00e9e",
+        "statut": "\u00e0 faire",
+        "date_creation": "2026-02-03",
+        "date_limite": "2026-02-07",
+        "responsable": "Ousmane"
+    },
+    {
+        "id": "10",
+        "titre": "V\u00e9rification inventaire",
+        "description": "Contr\u00f4ler le stock et signaler les articles manquants.",
+        "priorite": "faible",
+        "statut": "termin\u00e9e",
+        "date_creation": "2026-01-29",
+        "date_limite": "2026-02-04",
+        "responsable": "Coumba"
+    },
+    {
+        "id": "6983a6e7b4397",
+        "titre": "R\u00e9daction rapport 5",
+        "description": null,
+        "priorite": "moyenne",
+        "statut": "termin\u00e9e",
+        "date_creation": null,
+        "date_limite": "2026-02-20",
+        "responsable": "meki"
+    }
+]
